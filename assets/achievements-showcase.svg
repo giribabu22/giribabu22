@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="100%" height="100%" role="img" aria-label="Achievements, Promotions and Production Impact Highlights">
+  <defs>
+    <linearGradient id="achBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0B1325" />
+    </linearGradient>
+
+    <linearGradient id="achBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <clipPath id="achClip">
+      <rect x="2" y="2" width="1196" height="241" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      @keyframes badgePulse {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      .bar { animation: badgePulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#achClip)">
+    <rect x="2" y="2" width="1196" height="241" rx="18" fill="url(#achBg)" />
+
+    <!-- Header -->
+    <rect x="2" y="2" width="1196" height="42" fill="#080E1E" />
+    <line x1="2" y1="44" x2="1198" y2="44" stroke="#1E293B" stroke-width="1" />
+    <text x="28" y="28" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.1">
+      ACHIEVEMENTS &amp; RECOGNITION // <tspan fill="#FBBF24">PROMOTIONS, AWARDS &amp; PRODUCTION OUTCOMES</tspan>
+    </text>
+
+    <!-- Card 1: Intern to Tech Lead -->
+    <g transform="translate(28, 60)">
+      <rect x="0" y="0" width="272" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar" x="0" y="0" width="272" height="4" rx="2" fill="#38BDF8" />
+      <text x="16" y="26" class="mono" font-size="10" font-weight="700" fill="#38BDF8">PROGRESSION · 2022–2026</text>
+      <text x="16" y="54" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Intern → Tech Lead</text>
+      <text x="16" y="80" class="sans" font-size="12" fill="#94A3B8">Climbed from Software Intern</text>
+      <text x="16" y="99" class="sans" font-size="12" fill="#94A3B8">to Backend Lead, Senior SWE</text>
+      <text x="16" y="118" class="sans" font-size="12" fill="#94A3B8">&amp; Tech Lead in ~4 years.</text>
+      <text x="16" y="147" class="mono" font-size="10.5" fill="#7DD3FC">Promoted 3 Mo In @ Sparquer</text>
+    </g>
+
+    <!-- Card 2: Best Employee Award -->
+    <g transform="translate(318, 60)">
+      <rect x="0" y="0" width="272" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar" x="0" y="0" width="272" height="4" rx="2" fill="#10B981" />
+      <text x="16" y="26" class="mono" font-size="10" font-weight="700" fill="#34D399">AWARD · NAVGURUKUL 2024</text>
+      <text x="16" y="54" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Best Employee '24</text>
+      <text x="16" y="80" class="sans" font-size="12" fill="#94A3B8">Recognized for reliability,</text>
+      <text x="16" y="99" class="sans" font-size="12" fill="#94A3B8">backend leadership, and calm</text>
+      <text x="16" y="118" class="sans" font-size="12" fill="#94A3B8">root-cause incident resolution.</text>
+      <text x="16" y="147" class="mono" font-size="10.5" fill="#6EE7B7">3 Google APIs Shipped Solo</text>
+    </g>
+
+    <!-- Card 3: Startup Pitch 1st Prize -->
+    <g transform="translate(608, 60)">
+      <rect x="0" y="0" width="272" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar" x="0" y="0" width="272" height="4" rx="2" fill="#F59E0B" />
+      <text x="16" y="26" class="mono" font-size="10" font-weight="700" fill="#FBBF24">STARTUP PITCH · MAY 2022</text>
+      <text x="16" y="54" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">1st Prize Winner</text>
+      <text x="16" y="80" class="sans" font-size="12" fill="#94A3B8">Won Tech Startup Pitch Event</text>
+      <text x="16" y="99" class="sans" font-size="12" fill="#94A3B8">for "Law Bagisha"—teaching</text>
+      <text x="16" y="118" class="sans" font-size="12" fill="#94A3B8">legal rights simply to kids.</text>
+      <text x="16" y="147" class="mono" font-size="10.5" fill="#FCD34D">Builder &amp; Product Thinker</text>
+    </g>
+
+    <!-- Card 4: Mission-Critical Delivery -->
+    <g transform="translate(898, 60)">
+      <rect x="0" y="0" width="274" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar" x="0" y="0" width="274" height="4" rx="2" fill="#818CF8" />
+      <text x="16" y="26" class="mono" font-size="10" font-weight="700" fill="#A5B4FC">DELIVERY SCALE · PROD</text>
+      <text x="16" y="54" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Zero-Loss Systems</text>
+      <text x="16" y="80" class="sans" font-size="12" fill="#94A3B8">Shipped 60+ field GovTech</text>
+      <text x="16" y="99" class="sans" font-size="12" fill="#94A3B8">workflows (1,000+ apps), LMS</text>
+      <text x="16" y="118" class="sans" font-size="12" fill="#94A3B8">scoring &amp; real-time AI ops.</text>
+      <text x="16" y="147" class="mono" font-size="10.5" fill="#C7D2FE">GovTech · EdTech · AI Vision</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="241" rx="18" fill="none" stroke="url(#achBorder)" stroke-width="1.5" />
+</svg>
