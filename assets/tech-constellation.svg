@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 375" width="100%" height="100%" role="img" aria-label="Technical Arsenal Matrix - Pillala Giribabu">
+  <defs>
+    <linearGradient id="tcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0B1325" />
+    </linearGradient>
+
+    <linearGradient id="tcBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45" />
+    </linearGradient>
+
+    <clipPath id="tcClip">
+      <rect x="2" y="2" width="1196" height="371" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      @keyframes shimmer {
+        0%, 100% { stroke-opacity: 0.35; }
+        50% { stroke-opacity: 0.9; }
+      }
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      .pill-border-1 { animation: shimmer 3.2s ease-in-out infinite; }
+      .pill-border-2 { animation: shimmer 3.2s ease-in-out 1.0s infinite; }
+      .pill-border-3 { animation: shimmer 3.2s ease-in-out 2.0s infinite; }
+      .bar-glow { animation: barPulse 2.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#tcClip)">
+    <rect x="2" y="2" width="1196" height="371" rx="18" fill="url(#tcBg)" />
+
+    <!-- Header -->
+    <rect x="2" y="2" width="1196" height="44" fill="#080E1E" />
+    <line x1="2" y1="46" x2="1198" y2="46" stroke="#1E293B" stroke-width="1" />
+    <text x="28" y="29" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">
+      TECH ARSENAL MATRIX // <tspan fill="#A855F7">FULL-STACK · VECTOR AI · ON-PREM &amp; CLOUD</tspan>
+    </text>
+
+    <!-- COLUMN 1: LANGUAGES & FRAMEWORKS -->
+    <g transform="translate(28, 64)">
+      <rect x="0" y="0" width="368" height="288" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar-glow" x="0" y="0" width="368" height="4" rx="2" fill="#38BDF8" />
+      <text x="18" y="28" class="mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1">01 // LANGUAGES &amp; FRAMEWORKS</text>
+      <text x="18" y="48" class="sans" font-size="11.5" fill="#64748B">Typed orchestration, APIs &amp; reactive web clients</text>
+
+      <!-- 6x2 Pill Grid (x=16, 190 | w=162, h=30, dy=37) -->
+      <g transform="translate(16, 64)">
+        <rect class="pill-border-1" x="0" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#38BDF8" stroke-width="1" />
+        <text x="81" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
+        <rect class="pill-border-2" x="174" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#38BDF8" stroke-width="1" />
+        <text x="255" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Python</text>
+
+        <rect class="pill-border-2" x="0" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">JavaScript</text>
+        <rect class="pill-border-3" x="174" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">SQL &amp; Bash</text>
+
+        <rect class="pill-border-3" x="0" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#38BDF8" stroke-width="1" />
+        <text x="81" y="91" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">NestJS</text>
+        <rect class="pill-border-1" x="174" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#38BDF8" stroke-width="1" />
+        <text x="255" y="91" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Next.js</text>
+
+        <rect class="pill-border-1" x="0" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Node.js</text>
+        <rect class="pill-border-2" x="174" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">React</text>
+
+        <rect class="pill-border-2" x="0" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Express</text>
+        <rect class="pill-border-3" x="174" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Hapi.js</text>
+
+        <rect class="pill-border-3" x="0" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Tailwind CSS</text>
+        <rect class="pill-border-1" x="174" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">React Native</text>
+      </g>
+    </g>
+
+    <!-- COLUMN 2: MESSAGING, DATA & VECTOR AI -->
+    <g transform="translate(416, 64)">
+      <rect x="0" y="0" width="368" height="288" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar-glow" x="0" y="0" width="368" height="4" rx="2" fill="#A855F7" />
+      <text x="18" y="28" class="mono" font-size="11" font-weight="700" fill="#C084FC" letter-spacing="1">02 // MESSAGING, DATA &amp; VECTOR AI</text>
+      <text x="18" y="48" class="sans" font-size="11.5" fill="#64748B">Async queues, relational/vector stores &amp; CV pipelines</text>
+
+      <g transform="translate(16, 64)">
+        <rect class="pill-border-2" x="0" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#A855F7" stroke-width="1" />
+        <text x="81" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">RabbitMQ</text>
+        <rect class="pill-border-3" x="174" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#A855F7" stroke-width="1" />
+        <text x="255" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Redis</text>
+
+        <rect class="pill-border-3" x="0" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#A855F7" stroke-width="1" />
+        <text x="81" y="55" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">PostgreSQL</text>
+        <rect class="pill-border-1" x="174" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Prisma ORM</text>
+
+        <rect class="pill-border-1" x="0" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#A855F7" stroke-width="1" />
+        <text x="81" y="91" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Qdrant</text>
+        <rect class="pill-border-2" x="174" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="91" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">DynamoDB</text>
+
+        <rect class="pill-border-2" x="0" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">YOLO</text>
+        <rect class="pill-border-3" x="174" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">ArcFace</text>
+
+        <rect class="pill-border-3" x="0" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">GStreamer</text>
+        <rect class="pill-border-1" x="174" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">RTSP Streams</text>
+
+        <rect class="pill-border-1" x="0" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Similarity Search</text>
+        <rect class="pill-border-2" x="174" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Judge0 Engine</text>
+      </g>
+    </g>
+
+    <!-- COLUMN 3: DEPLOYMENT, CLOUD & PRACTICES -->
+    <g transform="translate(804, 64)">
+      <rect x="0" y="0" width="368" height="288" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect class="bar-glow" x="0" y="0" width="368" height="4" rx="2" fill="#10B981" />
+      <text x="18" y="28" class="mono" font-size="11" font-weight="700" fill="#34D399" letter-spacing="1">03 // CLOUD, ON-PREM &amp; PRACTICES</text>
+      <text x="18" y="48" class="sans" font-size="11.5" fill="#64748B">Multi-tenant security, AWS infra &amp; shipping velocity</text>
+
+      <g transform="translate(16, 64)">
+        <rect class="pill-border-3" x="0" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#10B981" stroke-width="1" />
+        <text x="81" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Docker</text>
+        <rect class="pill-border-1" x="174" y="0" width="162" height="29" rx="7" fill="#0B1224" stroke="#10B981" stroke-width="1" />
+        <text x="255" y="19" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">On-Premise</text>
+
+        <rect class="pill-border-1" x="0" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#10B981" stroke-width="1" />
+        <text x="81" y="55" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">AWS EC2 / S3</text>
+        <rect class="pill-border-2" x="174" y="36" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Lambda / API GW</text>
+
+        <rect class="pill-border-2" x="0" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="91" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">CloudFront / IAM</text>
+        <rect class="pill-border-3" x="174" y="72" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="91" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Nginx &amp; CI/CD</text>
+
+        <rect class="pill-border-3" x="0" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">JWT / OAuth</text>
+        <rect class="pill-border-1" x="174" y="108" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="127" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">RBAC Auth</text>
+
+        <rect class="pill-border-1" x="0" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Multi-Tenant SaaS</text>
+        <rect class="pill-border-2" x="174" y="144" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Unit / API Tests</text>
+
+        <rect class="pill-border-2" x="0" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="81" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Git &amp; UAT</text>
+        <rect class="pill-border-3" x="174" y="180" width="162" height="29" rx="7" fill="#0B1224" stroke="#1E293B" stroke-width="1" />
+        <text x="255" y="199" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1">Root-Cause Debug</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="371" rx="18" fill="none" stroke="url(#tcBorder)" stroke-width="1.5" />
+</svg>

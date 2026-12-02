@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%" role="img" aria-label="Pillala Giribabu - Full-Stack Software Engineer and Distributed Systems Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#0B1224" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#A5B4FC" />
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="376" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseRing {
+        0% { transform: scale(1); opacity: 0.85; }
+        70% { transform: scale(2.2); opacity: 0; }
+        100% { transform: scale(2.2); opacity: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-20px); }
+        100% { transform: translateY(390px); }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -48; }
+      }
+      @keyframes waveShift {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-60px); }
+      }
+      .cursor { animation: blink 1.05s infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.2s ease-out infinite; }
+      .scanline { animation: scanSweep 7s linear infinite; }
+      .flow-line { stroke-dasharray: 8 8; animation: dashFlow 1.8s linear infinite; }
+      .wave-line { animation: waveShift 2.5s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Canvas -->
+    <rect x="2" y="2" width="1196" height="376" rx="18" fill="url(#bgGrad)" />
+    <rect x="2" y="2" width="1196" height="376" fill="url(#cyberGrid)" />
+    <rect x="2" y="2" width="1196" height="376" fill="url(#glowLeft)" />
+    <rect x="2" y="2" width="1196" height="376" fill="url(#glowRight)" />
+
+    <!-- Animated Circuit Conduits -->
+    <path id="circuitTop" d="M 0 14 L 420 14 L 455 8 L 1200 8" fill="none" stroke="#1E3A8A" stroke-width="1" stroke-opacity="0.55" />
+    <path id="circuitBottom" d="M 0 364 L 540 364 L 575 352 L 1200 352" fill="none" stroke="#1E3A8A" stroke-width="1" stroke-opacity="0.55" />
+    <path class="flow-line" d="M 380 185 L 656 185" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" />
+
+    <!-- Moving Telemetry Particles -->
+    <circle r="3" fill="#38BDF8" filter="url(#neonGlow)">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 0 14 L 420 14 L 455 8 L 1200 8" />
+    </circle>
+    <circle r="2.8" fill="#10B981" filter="url(#neonGlow)">
+      <animateMotion dur="6.5s" repeatCount="indefinite" begin="1.5s" path="M 0 364 L 540 364 L 575 352 L 1200 352" />
+    </circle>
+
+    <!-- Subtle Scanline Sweep -->
+    <rect class="scanline" x="0" y="0" width="1200" height="14" fill="#38BDF8" opacity="0.035" />
+
+    <!-- Corner HUD Brackets -->
+    <path d="M 18 40 L 18 18 L 40 18" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7" />
+    <path d="M 1160 18 L 1182 18 L 1182 40" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.7" />
+    <path d="M 18 340 L 18 362 L 40 362" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.7" />
+    <path d="M 1160 362 L 1182 362 L 1182 340" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7" />
+
+    <!-- Left Panel: Identity & Positioning -->
+    <text x="48" y="46" class="mono" font-size="11" fill="#64748B" letter-spacing="1.6">SYS.ID // GIRIBABU-22 · NODE.01</text>
+
+    <!-- Online Status Pill -->
+    <rect x="48" y="62" width="374" height="28" rx="14" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <circle class="pulse-ring" cx="66" cy="76" r="5" fill="#10B981" />
+    <circle cx="66" cy="76" r="4" fill="#34D399" filter="url(#neonGlow)" />
+    <text x="80" y="80" class="mono" font-size="11.5" fill="#A7F3D0" letter-spacing="0.5">ONLINE · HYDERABAD, IN · 4+ YRS EXP</text>
+
+    <!-- Main Hero Name -->
+    <text x="46" y="146" class="sans" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.8">PILLALA GIRIBABU</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="179" class="sans" font-size="16" font-weight="600" fill="#E2E8F0">
+      Giri / Prem <tspan fill="#64748B"> · </tspan><tspan fill="#CBD5E1">Full-Stack Software Engineer</tspan>
+    </text>
+
+    <!-- Focus Line -->
+    <text x="48" y="208" class="mono" font-size="14" font-weight="600" fill="#38BDF8">
+      TypeScript · Python · Distributed Systems · Real-Time CV
+    </text>
+
+    <!-- Bio Summary -->
+    <text x="48" y="242" class="sans" font-size="13.5" fill="#94A3B8">
+      Architecting event-driven backends, bounded RTSP/YOLO vision pipelines,
+    </text>
+    <text x="48" y="263" class="sans" font-size="13.5" fill="#94A3B8">
+      and mission-critical GovTech &amp; multi-tenant SaaS platforms.
+    </text>
+
+    <!-- 4 Telemetry Stat Pills -->
+    <g transform="translate(48, 288)">
+      <rect x="0" y="0" width="128" height="52" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="0" width="128" height="3" rx="1.5" fill="#38BDF8" />
+      <text x="14" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">4+ YEARS</text>
+      <text x="14" y="41" class="sans" font-size="11" fill="#94A3B8">Production Systems</text>
+
+      <rect x="140" y="0" width="142" height="52" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="140" y="0" width="142" height="3" rx="1.5" fill="#818CF8" />
+      <text x="154" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">GOV + AI</text>
+      <text x="154" y="41" class="sans" font-size="11" fill="#94A3B8">ALMS · AccessHub</text>
+
+      <rect x="294" y="0" width="136" height="52" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="294" y="0" width="136" height="3" rx="1.5" fill="#10B981" />
+      <text x="308" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">TS + PYTHON</text>
+      <text x="308" y="41" class="sans" font-size="11" fill="#94A3B8">NestJS · Next · CV</text>
+
+      <rect x="442" y="0" width="140" height="52" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="442" y="0" width="140" height="3" rx="1.5" fill="#F59E0B" />
+      <text x="456" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">AWS + EDGE</text>
+      <text x="456" y="41" class="sans" font-size="11" fill="#94A3B8">Docker · On-Prem</text>
+    </g>
+
+    <!-- Right Panel: Live Telemetry Terminal -->
+    <g transform="translate(658, 34)">
+      <rect x="0" y="0" width="498" height="312" rx="14" fill="#060A15" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="498" height="3" rx="1.5" fill="url(#accentBar)" />
+
+      <!-- Terminal Title Bar -->
+      <rect x="1" y="3" width="496" height="32" rx="12" fill="#0B1120" />
+      <line x1="1" y1="35" x2="497" y2="35" stroke="#1E293B" stroke-width="1" />
+      <circle cx="20" cy="19" r="5" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="38" cy="19" r="5" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="56" cy="19" r="5" fill="#10B981" fill-opacity="0.85" />
+      <text x="150" y="23" class="mono" font-size="11.5" fill="#64748B">giribabu@sparquer: ~/prod-cluster</text>
+
+      <!-- Terminal Commands & Telemetry -->
+      <text x="20" y="62" class="mono" font-size="12" fill="#38BDF8">$ whoami --status</text>
+      <text x="20" y="81" class="mono" font-size="12" fill="#E2E8F0">
+        <tspan fill="#10B981">&gt;</tspan> Software Engineer @ Sparquer <tspan fill="#94A3B8">(Promoted 3mo)</tspan>
+      </text>
+
+      <text x="20" y="109" class="mono" font-size="12" fill="#38BDF8">$ ls -la ./flagship-systems</text>
+      <text x="20" y="128" class="mono" font-size="12" fill="#E2E8F0">
+        <tspan fill="#A5B4FC">AccessHub</tspan> <tspan fill="#64748B">:</tspan> RTSP · YOLO · ArcFace · Qdrant
+      </text>
+      <text x="20" y="147" class="mono" font-size="12" fill="#E2E8F0">
+        <tspan fill="#38BDF8">ALMS Gov </tspan> <tspan fill="#64748B">:</tspan> 60+ Fields · RBAC · 1000+ Apps
+      </text>
+      <text x="20" y="166" class="mono" font-size="12" fill="#E2E8F0">
+        <tspan fill="#34D399">Zuvy LMS </tspan> <tspan fill="#64748B">:</tspan> Multi-Tenant · Redis · Judge0
+      </text>
+
+      <text x="20" y="194" class="mono" font-size="12" fill="#38BDF8">$ cat ./service-bus.conf</text>
+      <text x="20" y="213" class="mono" font-size="12" fill="#CBD5E1">
+        <tspan fill="#10B981">&gt;</tspan> NestJS · Next.js · RabbitMQ · Prisma · PG
+      </text>
+
+      <text x="20" y="241" class="mono" font-size="12" fill="#38BDF8">$ ./healthcheck --verify</text>
+      <text x="20" y="260" class="mono" font-size="12" fill="#34D399">
+        [OK] Zero-Data-Loss · Backpressure Tuned
+      </text>
+      <rect x="316" y="249" width="8" height="14" rx="1" fill="#38BDF8" class="cursor" />
+
+      <!-- Bottom Telemetry Waveform inside Terminal -->
+      <line x1="18" y1="278" x2="480" y2="278" stroke="#1E293B" stroke-width="1" />
+      <text x="20" y="297" class="mono" font-size="10.5" fill="#64748B">THROUGHPUT</text>
+      <g transform="translate(105, 282)">
+        <rect x="0" y="0" width="275" height="22" rx="4" fill="#0B1120" stroke="#1E293B" stroke-width="0.8" />
+        <clipPath id="waveClip">
+          <rect x="2" y="2" width="271" height="18" rx="3" />
+        </clipPath>
+        <g clip-path="url(#waveClip)">
+          <path class="wave-line" d="M 0 11 L 20 11 L 26 4 L 32 17 L 38 11 L 60 11 L 80 11 L 86 4 L 92 17 L 98 11 L 120 11 L 140 11 L 146 4 L 152 17 L 158 11 L 180 11 L 200 11 L 206 4 L 212 17 L 218 11 L 240 11 L 260 11 L 266 4 L 272 17 L 278 11 L 300 11 L 320 11 L 326 4 L 332 17 L 338 11 L 360 11" fill="none" stroke="#10B981" stroke-width="1.6" />
+        </g>
+      </g>
+      <text x="392" y="297" class="mono" font-size="10.5" fill="#10B981">LOW LATENCY</text>
+    </g>
+  </g>
+
+  <!-- Outer Glowing Frame -->
+  <rect x="2" y="2" width="1196" height="376" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>

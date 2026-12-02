@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%" role="img" aria-label="AccessHub Distributed Real-Time Computer Vision Architecture Diagram">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0B1325" />
+    </linearGradient>
+
+    <linearGradient id="archBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="archClip">
+      <rect x="2" y="2" width="1196" height="436" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -32; }
+      }
+      @keyframes ledPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pipe { stroke-dasharray: 6 6; animation: dashMove 1.4s linear infinite; }
+      .led { animation: ledPulse 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#archClip)">
+    <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#archBg)" />
+    <rect x="2" y="2" width="1196" height="436" fill="url(#archGrid)" />
+
+    <!-- Top Header Bar -->
+    <rect x="2" y="2" width="1196" height="46" fill="#080E1E" />
+    <line x1="2" y1="48" x2="1198" y2="48" stroke="#1E293B" stroke-width="1" />
+    <text x="28" y="30" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">
+      SYSTEM BLUEPRINT // <tspan fill="#38BDF8">ACCESSHUB</tspan> — REAL-TIME VISION &amp; MULTI-TENANT PIPELINE
+    </text>
+    <rect x="920" y="13" width="252" height="24" rx="12" fill="#064E3B" fill-opacity="0.4" stroke="#10B981" stroke-opacity="0.55" stroke-width="1" />
+    <circle class="led" cx="936" cy="25" r="4" fill="#34D399" filter="url(#glow)" />
+    <text x="948" y="29" class="mono" font-size="11" fill="#A7F3D0">ON-PREMISE DOCKER CLUSTER</text>
+
+    <!-- ROW 1: INGESTION -> EVENT BUS -> PYTHON CV -> QDRANT -->
+    <!-- Pipes Row 1 -->
+    <path class="pipe" d="M 282 134 L 324 134" fill="none" stroke="#38BDF8" stroke-width="2" />
+    <polygon points="328,134 320,129 320,139" fill="#38BDF8" />
+    <path class="pipe" d="M 576 134 L 618 134" fill="none" stroke="#F59E0B" stroke-width="2" />
+    <polygon points="622,134 614,129 614,139" fill="#F59E0B" />
+    <path class="pipe" d="M 870 134 L 912 134" fill="none" stroke="#A855F7" stroke-width="2" />
+    <polygon points="916,134 908,129 908,139" fill="#A855F7" />
+
+    <!-- Bridge Pipes: Row 1 -> Row 2 -->
+    <path class="pipe" d="M 453 198 L 453 262" fill="none" stroke="#F59E0B" stroke-width="2" />
+    <polygon points="453,266 448,258 458,258" fill="#F59E0B" />
+    <path class="pipe" d="M 1041 198 L 1041 226 L 660 226 L 660 262" fill="none" stroke="#A855F7" stroke-width="2" />
+    <polygon points="660,266 655,258 665,258" fill="#A855F7" />
+
+    <!-- Pipes Row 2 -->
+    <path class="pipe" d="M 428 332 L 386 332" fill="none" stroke="#10B981" stroke-width="2" />
+    <polygon points="382,332 390,327 390,337" fill="#10B981" />
+    <path class="pipe" d="M 772 332 L 814 332" fill="none" stroke="#38BDF8" stroke-width="2" />
+    <polygon points="818,332 810,327 810,337" fill="#38BDF8" />
+
+    <!-- Animated Glowing Packets -->
+    <circle r="4" fill="#38BDF8" filter="url(#glow)">
+      <animateMotion dur="1.1s" repeatCount="indefinite" path="M 282 134 L 330 134" />
+    </circle>
+    <circle r="4" fill="#FBBF24" filter="url(#glow)">
+      <animateMotion dur="1.1s" repeatCount="indefinite" begin="0.3s" path="M 576 134 L 624 134" />
+    </circle>
+    <circle r="4" fill="#C084FC" filter="url(#glow)">
+      <animateMotion dur="1.1s" repeatCount="indefinite" begin="0.6s" path="M 870 134 L 918 134" />
+    </circle>
+    <circle r="4" fill="#FBBF24" filter="url(#glow)">
+      <animateMotion dur="1.4s" repeatCount="indefinite" path="M 453 198 L 453 268" />
+    </circle>
+    <circle r="4" fill="#C084FC" filter="url(#glow)">
+      <animateMotion dur="2.2s" repeatCount="indefinite" path="M 1041 198 L 1041 226 L 660 226 L 660 268" />
+    </circle>
+    <circle r="4" fill="#34D399" filter="url(#glow)">
+      <animateMotion dur="1.2s" repeatCount="indefinite" path="M 428 332 L 380 332" />
+    </circle>
+    <circle r="4" fill="#38BDF8" filter="url(#glow)">
+      <animateMotion dur="1.2s" repeatCount="indefinite" begin="0.4s" path="M 772 332 L 820 332" />
+    </circle>
+
+    <!-- Node 1: RTSP + GStreamer -->
+    <g transform="translate(36, 70)">
+      <rect x="0" y="0" width="246" height="128" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="246" height="4" rx="2" fill="#38BDF8" />
+      <circle class="led" cx="226" cy="22" r="4" fill="#38BDF8" />
+      <text x="16" y="24" class="mono" font-size="10" fill="#38BDF8" letter-spacing="1">01 // EDGE INGESTION</text>
+      <text x="16" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">RTSP + GStreamer</text>
+      <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">• Controlled frame sampling</text>
+      <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">• Bounded queues &amp; auto-reconnect</text>
+      <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">• Zero stale-frame buildup</text>
+    </g>
+
+    <!-- Node 2: RabbitMQ + Redis -->
+    <g transform="translate(330, 70)">
+      <rect x="0" y="0" width="246" height="128" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="246" height="4" rx="2" fill="#F59E0B" />
+      <circle class="led" cx="226" cy="22" r="4" fill="#F59E0B" />
+      <text x="16" y="24" class="mono" font-size="10" fill="#FBBF24" letter-spacing="1">02 // ASYNC MESSAGE BUS</text>
+      <text x="16" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">RabbitMQ + Redis</text>
+      <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">• Async job queue distribution</text>
+      <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">• Worker concurrency caps</text>
+      <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">• Backpressure &amp; RAM stability</text>
+    </g>
+
+    <!-- Node 3: Python CV Workers -->
+    <g transform="translate(624, 70)">
+      <rect x="0" y="0" width="246" height="128" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="246" height="4" rx="2" fill="#818CF8" />
+      <circle class="led" cx="226" cy="22" r="4" fill="#818CF8" />
+      <text x="16" y="24" class="mono" font-size="10" fill="#A5B4FC" letter-spacing="1">03 // PYTHON CV WORKERS</text>
+      <text x="16" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">YOLO + ArcFace</text>
+      <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">• Decoupled detect vs recognize</text>
+      <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">• Eliminates redundant inference</text>
+      <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">• High-precision face embeddings</text>
+    </g>
+
+    <!-- Node 4: Qdrant Vector DB -->
+    <g transform="translate(918, 70)">
+      <rect x="0" y="0" width="246" height="128" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="246" height="4" rx="2" fill="#A855F7" />
+      <circle class="led" cx="226" cy="22" r="4" fill="#A855F7" />
+      <text x="16" y="24" class="mono" font-size="10" fill="#D8B4FE" letter-spacing="1">04 // VECTOR SIMILARITY</text>
+      <text x="16" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Qdrant Vector DB</text>
+      <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">• Low-latency similarity search</text>
+      <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">• Org-isolated face collections</text>
+      <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">• Attendance &amp; visitor matching</text>
+    </g>
+
+    <!-- Docker On-Premise Container Zone -->
+    <rect x="22" y="240" width="1156" height="178" rx="14" fill="#080F20" fill-opacity="0.55" stroke="#334155" stroke-width="1.2" stroke-dasharray="6 5" />
+    <rect x="34" y="244" width="320" height="18" rx="4" fill="#070C1B" />
+    <text x="42" y="257" class="mono" font-size="10.5" fill="#94A3B8" letter-spacing="1.1">ON-PREMISE DOCKER // MULTI-TENANT NODES</text>
+
+    <!-- Node 5: Next.js Web Client -->
+    <g transform="translate(36, 268)">
+      <rect x="0" y="0" width="344" height="130" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="344" height="4" rx="2" fill="#10B981" />
+      <circle class="led" cx="324" cy="22" r="4" fill="#10B981" />
+      <text x="18" y="24" class="mono" font-size="10" fill="#34D399" letter-spacing="1">07 // RESPONSIVE WEB CLIENT</text>
+      <text x="18" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Next.js + TypeScript UI</text>
+      <text x="18" y="73" class="sans" font-size="12.2" fill="#94A3B8">• Real-time attendance, visitor &amp; security consoles</text>
+      <text x="18" y="93" class="sans" font-size="12.2" fill="#94A3B8">• Server-backed pagination &amp; multi-org workspaces</text>
+      <text x="18" y="113" class="sans" font-size="12.2" fill="#94A3B8">• Strongly typed end-to-end API contracts</text>
+    </g>
+
+    <!-- Node 6: NestJS API -->
+    <g transform="translate(428, 268)">
+      <rect x="0" y="0" width="344" height="130" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="344" height="4" rx="2" fill="#EC4899" />
+      <circle class="led" cx="324" cy="22" r="4" fill="#EC4899" />
+      <text x="18" y="24" class="mono" font-size="10" fill="#F472B6" letter-spacing="1">05 // SERVICE ORCHESTRATION</text>
+      <text x="18" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">NestJS TypeScript Core</text>
+      <text x="18" y="73" class="sans" font-size="12.2" fill="#94A3B8">• Standardized API contracts &amp; event payloads</text>
+      <text x="18" y="93" class="sans" font-size="12.2" fill="#94A3B8">• Strict tenant isolation across streams &amp; events</text>
+      <text x="18" y="113" class="sans" font-size="12.2" fill="#94A3B8">• RBAC, JWT/OAuth &amp; release reliability</text>
+    </g>
+
+    <!-- Node 7: PostgreSQL + Prisma -->
+    <g transform="translate(820, 268)">
+      <rect x="0" y="0" width="344" height="130" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="0" y="0" width="344" height="4" rx="2" fill="#38BDF8" />
+      <circle class="led" cx="324" cy="22" r="4" fill="#38BDF8" />
+      <text x="18" y="24" class="mono" font-size="10" fill="#38BDF8" letter-spacing="1">06 // RELATIONAL PERSISTENCE</text>
+      <text x="18" y="48" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">PostgreSQL + Prisma ORM</text>
+      <text x="18" y="73" class="sans" font-size="12.2" fill="#94A3B8">• Query tuning &amp; strategic composite indexing</text>
+      <text x="18" y="93" class="sans" font-size="12.2" fill="#94A3B8">• Isolated camera, employee &amp; event schemas</text>
+      <text x="18" y="113" class="sans" font-size="12.2" fill="#94A3B8">• High-integrity multi-organization scaling</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="436" rx="18" fill="none" stroke="url(#archBorder)" stroke-width="1.5" />
+</svg>

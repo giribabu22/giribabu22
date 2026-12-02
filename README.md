@@ -1,106 +1,187 @@
-<p align="center">
-  <img src="https://github.com/thompsonemerson/thompsonemerson/raw/master/cover-thompson.png" height="200"/>
-</p>
+<div align="center">
+  <img src="./assets/hero-command-center.svg" width="100%" alt="Pillala Giribabu — Full-Stack Software Engineer & Distributed Systems Command Center" />
+</div>
 
-<h1 align="center">👋 Hey, I'm <b>Giri Babu (Prem)</b></h1>
+<div align="center">
+  <br />
+  <a href="https://github.com/giribabu22">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=920&lines=Full-Stack+Software+Engineer+%7C+TypeScript%2C+Python+%26+Distributed+Systems;Event-Driven+Backends+%2B+Real-Time+RTSP%2FYOLO%2FArcFace+Vision+Pipelines;Mission-Critical+GovTech+(ALMS)+%26+Multi-Tenant+SaaS+(Zuvy+%26+AccessHub);Zero-Data-Loss+Migrations+%C2%B7+Backpressure+Tuning+%C2%B7+On-Prem+Docker+%26+AWS" alt="Typing SVG" />
+  </a>
+  <br />
 
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
+  <a href="mailto:pillala.giribabu7@gmail.com">
+    <img src="https://img.shields.io/badge/pillala.giribabu7%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/giri-babu-8b7786242">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/giribabu22">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Hyderabad%2C_India-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Hyderabad, India" />
+  <img src="https://komarev.com/ghpvc/?username=giribabu22&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
 
-&nbsp;***About Me***  
-
-✔ Known as: ***Giri Babu (Prem)*** <br>
-✔ 🔭 Currently working as a **Software Developer at Sparquer** <br>
-✔ 🌱 My learning goal: **“Everything!” 😃** <br>
-✔ 👨‍💻 Check out all my projects here: **[github.com/giribabu22](https://github.com/giribabu22)** <br>
-✔ 💼 I have **3 years of experience** as a **Backend Developer, Full-Stack Developer, and AWS Developer** <br>
-✔ 🧠 Ask me anything—if I’m alive, I’ll answer 😉 <br>
-✔ 😎 Fun fact: *I try to learn something new every day and make the past proud.* <br><br><br>
-
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</a>
+<br />
 
 ---
 
-## ⚙️ Things I Know  
-<i>Tools, languages, and technologies I enjoy working with.</i>
+## ⚡ Engineering DNA
 
-<br>
+Full-stack software engineer with **4 years of production experience** architecting web platforms, event-driven backends, and real-time computer vision pipelines across **TypeScript, Python, JavaScript, SQL, Bash, Next.js, NestJS, Node.js, React, and PostgreSQL**.
+
+- 🧠 **Dual-Runtime System Design:** Pairs **TypeScript** (`NestJS` APIs & `Next.js` web clients) for strongly typed service orchestration and UI responsiveness with **Python** computer vision inference modules—bridged via **RabbitMQ**, **Redis**, **PostgreSQL/Prisma**, and **Qdrant**.
+- 🏛️ **Mission-Critical Reliability:** Delivered government-grade approval platforms for the **Government of Telangana**, multi-tenant EdTech systems with automated **Judge0** scoring, and on-premise real-time attendance/visitor/security pipelines.
+- 🔧 **Production First:** Obsessed with bounded queues, backpressure control, standardized API/event contracts, zero-data-loss schema restructuring, query/index tuning, and root-cause debugging.
+
+---
+
+## 🏗️ Live Architecture Spotlight — AccessHub
+
+<div align="center">
+  <img src="./assets/accesshub-architecture.svg" width="100%" alt="AccessHub Real-Time AI Vision & Multi-Tenant Distributed Architecture" />
+</div>
+
+<br />
+
+## 🚀 Flagship Production Systems
 
 <table>
   <tr>
-    <td align="center" width="110">
-      <img src="https://github.com/giribabu22/giribabu22/assets/102803078/d2dff2a8-13d4-4bb2-9d92-6bf93cbda0f4" width="45"/>
-      <br><b>Python</b>
+    <td width="33%" valign="top">
+      <h3>👁️ AccessHub</h3>
+      <sub><b>AI Attendance, Visitor &amp; Security Platform</b> · <i>Sparquer</i></sub>
+      <br /><br />
+      Engineered multi-service architecture across Python CV inference, NestJS orchestration, Next.js UI, and on-premise Docker nodes.
+      <br /><br />
+      <code>TypeScript</code> <code>Python</code> <code>NestJS</code> <code>Next.js</code> <code>RabbitMQ</code> <code>Redis</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Qdrant</code> <code>YOLO</code> <code>ArcFace</code> <code>GStreamer</code> <code>RTSP</code> <code>Docker</code>
     </td>
-    <td align="center" width="110">
-      <img src="https://github.com/giribabu22/giribabu22/assets/102803078/815ce273-f08c-4006-9e59-129986fc0a4b" width="45"/>
-      <br><b>JavaScript</b>
+    <td width="33%" valign="top">
+      <h3>🛡️ ALMS</h3>
+      <sub><b>Arms License Management System</b> · <i>Govt. of Telangana</i></sub>
+      <br /><br />
+      Replaced manual routing with a <b>60+ field</b> auditable approval workflow, multi-level RBAC, Aadhaar/PAN checks, and zero-data-loss DB restructuring.
+      <br /><br />
+      <code>Node.js</code> <code>NestJS</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>Prisma</code> <code>AWS EC2/S3</code> <code>CloudFront</code> <code>IAM</code> <code>Docker</code> <code>Nginx</code>
     </td>
-    <td align="center" width="110">
-      <img src="https://www.liblogo.com/img-logo/no6273n057-node-js-logo-nodejs-transparent-logo-google-search.png" width="45"/>
-      <br><b>Node.js</b>
+    <td width="33%" valign="top">
+      <h3>🎓 Zuvy LMS</h3>
+      <sub><b>Multi-Tenant Learning Platform</b> · <i>NavGurukul</i></sub>
+      <br /><br />
+      Architected bootcamp-to-module-to-chapter multi-tenant PostgreSQL schemas, Redis-cached progress views, and Judge0 code execution.
+      <br /><br />
+      <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code> <code>AWS</code> <code>Judge0</code> <code>REST APIs</code> <code>Google APIs</code>
     </td>
-    <td align="center" width="110">
-      <img src="https://w7.pngwing.com/pngs/595/79/png-transparent-dart-programming-language-flutter-object-oriented-programming-flutter-logo-class-fauna-bird.png" width="45"/>
-      <br><b>Flutter</b>
+  </tr>
+</table>
+
+<details>
+<summary>🔍 <b>Deep-Dive Architectural Decisions &amp; Engineering Outcomes (Click to Expand)</b></summary>
+<br />
+
+- **AccessHub — Video &amp; Resource Optimization:** Engineered `RTSP`/`GStreamer` frame-processing pipelines with controlled frame sampling, bounded queues, worker concurrency limits, and automated camera reconnection to cut processing delays, eliminate stale-frame buildup, and keep CPU/RAM predictable.
+- **AccessHub — Decoupled Inference &amp; Multi-Tenancy:** Separated `YOLO` object detection from `ArcFace` face recognition to eliminate redundant model runs, paired embeddings with `Qdrant` similarity search, and enforced strict organization-level isolation across camera streams, employee records, face embeddings, and attendance events.
+- **AccessHub — On-Premise Scale:** Packaged modular `Docker` services for on-premise server nodes while applying `Prisma` query tuning, database indexing, pagination, and responsive `Next.js` updates.
+- **ALMS — Workflow &amp; Data Integrity:** Restructured license, application, and file relationships in `PostgreSQL` with zero data loss across existing records, built full audit trails with `RBAC` and Aadhaar/PAN validation, set up `CI/CD` + automated test suites, and deployed on `AWS` (`EC2`, `S3`, `CloudFront`, `IAM`) via `Docker` &amp; `Nginx`.
+- **Zuvy &amp; SaaS Integrations:** Built multi-language automated `Judge0` code assessment for large student cohorts and independently shipped 3 production Google API integrations (**Google Calendar, Google Meet, YouTube**).
+
+</details>
+
+---
+
+## ⏳ Execution Timeline & Recognition
+
+<div align="center">
+  <img src="./assets/career-evolution.svg" width="100%" alt="Pillala Giribabu 4-Year Career Timeline & Awards" />
+</div>
+
+<br />
+
+---
+
+## 🧰 Technical Arsenal
+
+<div align="center">
+  <img src="./assets/tech-constellation.svg" width="100%" alt="Technical Arsenal Matrix" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=ts,py,js,nextjs,nestjs,nodejs,express,react,tailwind,postgres,redis,rabbitmq,prisma,dynamodb,docker,aws,nginx,bash,git,linux&perline=10&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br />
+
+---
+
+## 🧪 Open Source & Engineering Lab
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/modern-engineering-handbook"><b>📘 modern-engineering-handbook</b></a>
+      <br />
+      <sub>Software engineering handbook covering evergreen principles, hands-on labs, quizzes, and system diagrams — <a href="https://giribabu22.github.io/modern-engineering-handbook/"><b>Read Live Site ↗</b></a></sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://png.pngtree.com/png-clipart/20220909/original/pngtree-flutter-logo-icon-png-image_8504857.png" width="45"/>
-      <br><b>Dart</b>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/nexo-alpha"><b>⚡ nexo-alpha</b></a>
+      <br />
+      <sub><b>Nexo</b> — AI Application Framework built in TypeScript exploring modern agentic &amp; application workflows.</sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://image.pngaaa.com/681/876681-middle.png" width="45"/>
-      <br><b>AWS</b>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/portfolio"><b>🌐 portfolio</b></a>
+      <br />
+      <sub>Scroll-driven 3D interactive engineering portfolio written in TypeScript telling a software career as a journey.</sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" width="45"/>
-      <br><b>MySQL</b>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/assistant-Nikki-python"><b>🎙️ assistant-Nikki-python</b></a> · ⭐ 8
+      <br />
+      <sub>Voice-controlled Python personal assistant powered by SpeechRecognition, Selenium, and BeautifulSoup.</sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/233px-Postgresql_elephant.svg.png" width="45"/>
-      <br><b>PostgreSQL</b>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/AWS-Serverless-CRUD"><b>☁️ AWS-Serverless-CRUD</b></a>
+      <br />
+      <sub>Serverless CRUD service architecture using AWS Lambda, API Gateway, and DynamoDB patterns.</sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://github.com/giribabu22/giribabu22/assets/102803078/b7fc2c4c-a4d9-47d2-a097-622664cdebf7" width="45"/>
-      <br><b>HTML</b>
-    </td>
-    <td align="center" width="110">
-      <img src="https://github.com/giribabu22/giribabu22/assets/102803078/f3358d75-660a-4899-bb44-11bfbcd860c2" width="45"/>
-      <br><b>CSS</b>
-    </td>
-    <td align="center" width="110">
-      <img src="https://github.com/giribabu22/giribabu22/assets/102803078/70cbde69-3e8b-4f5f-8d27-c9252f2c7b6d" width="45"/>
-      <br><b>Git</b>
-    </td>
-    <td align="center" width="110">
-      <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" width="45"/>
-      <br><b>Heroku</b>
+    <td width="50%" valign="top">
+      <a href="https://github.com/giribabu22/CRUD-hapiJs-Postgres-in-Javascript"><b>🐘 CRUD-hapiJs-Postgres-in-Javascript</b></a>
+      <br />
+      <sub>Production-style REST API architecture pairing Hapi.js validation and PostgreSQL persistence.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🚀 Coding Profiles  
+## 📊 Live GitHub Telemetry
+
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=giribabu22&show_icons=true&theme=tokyonight" width="450" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=giribabu22&theme=dark&hide_border=true" width="450" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=giribabu22&theme=tokyonight" width="96%" alt="GitHub Profile Summary" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=giribabu22&theme=tokyonight" width="32%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=giribabu22&theme=tokyonight" width="32%" alt="Top Commit Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=giribabu22&theme=tokyonight&utcOffset=5.5" width="32%" alt="Productive Time (IST)" />
+  <br /><br />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=giribabu22&theme=tokyonight&hide_border=true" width="490" alt="GitHub Streak Stats" />
 </div>
 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</a>
+<br />
 
 ---
 
-## 🤝 Let's Connect  
+## 🤝 Connect & Collaborate
 
-[![Twitter Badge](https://img.shields.io/badge/-@giribabu-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white)](https://twitter.com/Harshkhatri24)  
-[![Gmail Badge](https://img.shields.io/badge/-Giribabu22@navgurukul.org-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:Giribabu22@navgurukul.org)  
-[![LinkedIn Badge](https://img.shields.io/badge/-Giri%20Babu-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giri-babu-8b7786242)
-
-<br>
-
-<h3 align="center">✨ Thank You for Visiting! ✨</h3>
+<div align="center">
+  <a href="mailto:pillala.giribabu7@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-pillala.giribabu7%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pillala Giribabu" />
+  </a>
+  <a href="https://www.linkedin.com/in/giri-babu-8b7786242">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-Giri_Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+  <a href="https://giribabu22.github.io/modern-engineering-handbook/">
+    <img src="https://img.shields.io/badge/Engineering_Handbook-Live_Docs-38BDF8?style=for-the-badge&logo=gitbook&logoColor=white" alt="Modern Engineering Handbook" />
+  </a>
+  <br /><br />
+  <img src="./assets/footer-pulse.svg" width="100%" alt="Let's Architect Something Resilient" />
+</div>
