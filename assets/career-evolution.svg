@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="100%" height="100%" role="img" aria-label="Career Evolution Timeline - Pillala Giribabu">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="100%" height="100%" role="img" aria-label="4-Chapter Engineering Journey Timeline - Pillala Giribabu">
   <defs>
     <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050814" />
@@ -6,13 +6,14 @@
     </linearGradient>
 
     <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" />
-      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="33%" stop-color="#10B981" />
+      <stop offset="66%" stop-color="#38BDF8" />
       <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
 
     <linearGradient id="tlBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.4" />
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
     </linearGradient>
@@ -26,7 +27,7 @@
     </filter>
 
     <clipPath id="tlClip">
-      <rect x="2" y="2" width="1196" height="351" rx="18" />
+      <rect x="2" y="2" width="1196" height="361" rx="18" />
     </clipPath>
 
     <style>
@@ -41,84 +42,101 @@
   </defs>
 
   <g clip-path="url(#tlClip)">
-    <rect x="2" y="2" width="1196" height="351" rx="18" fill="url(#tlBg)" />
+    <rect x="2" y="2" width="1196" height="361" rx="18" fill="url(#tlBg)" />
 
     <!-- Header -->
     <rect x="2" y="2" width="1196" height="44" fill="#080E1E" />
     <line x1="2" y1="46" x2="1198" y2="46" stroke="#1E293B" stroke-width="1" />
     <text x="28" y="29" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">
-      EXECUTION TIMELINE // <tspan fill="#10B981">4 YEARS</tspan> OF PRODUCTION OWNERSHIP (2022 – PRESENT)
+      THE JOURNEY // <tspan fill="#FBBF24">HIMALAYAN FELLOWSHIP</tspan> → <tspan fill="#10B981">BACKEND LEAD</tspan> → <tspan fill="#38BDF8">SYSTEMS ARCHITECT</tspan>
     </text>
 
     <!-- Horizontal Timeline Rail -->
-    <line x1="80" y1="80" x2="1120" y2="80" stroke="#1E293B" stroke-width="4" stroke-linecap="round" />
-    <line x1="80" y1="80" x2="1120" y2="80" stroke="url(#trackGrad)" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <line x1="70" y1="80" x2="1130" y2="80" stroke="#1E293B" stroke-width="4" stroke-linecap="round" />
+    <line x1="70" y1="80" x2="1130" y2="80" stroke="url(#trackGrad)" stroke-width="2" stroke-linecap="round" opacity="0.85" />
 
     <!-- Traveling Pulse Along Timeline -->
     <circle r="4.5" fill="#38BDF8" filter="url(#tlGlow)">
-      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 80 80 L 1120 80" />
+      <animateMotion dur="4.8s" repeatCount="indefinite" path="M 70 80 L 1130 80" />
     </circle>
 
-    <!-- Milestone Nodes -->
-    <circle class="node-ring" cx="206" cy="80" r="10" fill="#10B981" />
-    <circle cx="206" cy="80" r="7" fill="#050814" stroke="#10B981" stroke-width="3" />
+    <!-- 4 Milestone Nodes (centers: 164, 454, 744, 1034) -->
+    <circle class="node-ring" cx="164" cy="80" r="10" fill="#F59E0B" />
+    <circle cx="164" cy="80" r="7" fill="#050814" stroke="#F59E0B" stroke-width="3" />
 
-    <circle class="node-ring" cx="600" cy="80" r="10" fill="#38BDF8" />
-    <circle cx="600" cy="80" r="7" fill="#050814" stroke="#38BDF8" stroke-width="3" />
+    <circle class="node-ring" cx="454" cy="80" r="10" fill="#10B981" />
+    <circle cx="454" cy="80" r="7" fill="#050814" stroke="#10B981" stroke-width="3" />
 
-    <circle class="node-ring" cx="994" cy="80" r="10" fill="#818CF8" />
-    <circle cx="994" cy="80" r="7" fill="#050814" stroke="#818CF8" stroke-width="3" />
+    <circle class="node-ring" cx="744" cy="80" r="10" fill="#38BDF8" />
+    <circle cx="744" cy="80" r="7" fill="#050814" stroke="#38BDF8" stroke-width="3" />
 
-    <!-- Card 1: NavGurukul -->
+    <circle class="node-ring" cx="1034" cy="80" r="10" fill="#818CF8" />
+    <circle cx="1034" cy="80" r="7" fill="#050814" stroke="#818CF8" stroke-width="3" />
+
+    <!-- Chapter 1: Dharamshala & Pitch Win -->
     <g transform="translate(28, 104)">
-      <rect x="0" y="0" width="356" height="176" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
-      <rect x="0" y="0" width="356" height="3.5" rx="1.75" fill="#10B981" />
-      <text x="18" y="25" class="mono" font-size="10.5" font-weight="700" fill="#34D399">DEC 2022 – NOV 2025 · INDIA</text>
-      <text x="18" y="50" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">NavGurukul</text>
-      <text x="18" y="70" class="sans" font-size="12.5" font-weight="600" fill="#CBD5E1">Intern → SWE → Backend Lead</text>
-      <line x1="18" y1="84" x2="338" y2="84" stroke="#1E293B" stroke-width="1" />
-      <text x="18" y="105" class="sans" font-size="12" fill="#94A3B8">• Built Zuvy Multi-Tenant LMS &amp; Judge0 scoring</text>
-      <text x="18" y="125" class="sans" font-size="12" fill="#94A3B8">• Shipped 3 Google APIs (Calendar, Meet, YouTube)</text>
-      <text x="18" y="145" class="sans" font-size="12" fill="#94A3B8">• Owned PostgreSQL models, Redis &amp; root-cause ops</text>
-      <text x="18" y="164" class="mono" font-size="10.5" fill="#10B981">★ Best Employee Award (2024)</text>
+      <rect x="0" y="0" width="272" height="186" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#F59E0B" />
+      <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#FBBF24">2021 – 2022 · DHARAMSHALA</text>
+      <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">01. The Spark</text>
+      <text x="16" y="68" class="sans" font-size="11.5" font-weight="600" fill="#CBD5E1">NavGurukul Residential CS</text>
+      <line x1="16" y1="81" x2="256" y2="81" stroke="#1E293B" stroke-width="1" />
+      <text x="16" y="101" class="sans" font-size="11.5" fill="#94A3B8">• Peer-led CS in the Himalayas</text>
+      <text x="16" y="121" class="sans" font-size="11.5" fill="#94A3B8">• Built Python bots &amp; scrapers</text>
+      <text x="16" y="141" class="sans" font-size="11.5" fill="#94A3B8">• Pitched "Law Bagisha" for kids</text>
+      <text x="16" y="170" class="mono" font-size="10" fill="#FBBF24">★ 1st Prize Startup Pitch '22</text>
     </g>
 
-    <!-- Card 2: Sparquer ALMS -->
-    <g transform="translate(422, 104)">
-      <rect x="0" y="0" width="356" height="176" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
-      <rect x="0" y="0" width="356" height="3.5" rx="1.75" fill="#38BDF8" />
-      <text x="18" y="25" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">NOV 2025 – JAN 2026 · HYDERABAD</text>
-      <text x="18" y="50" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Sparquer · ALMS</text>
-      <text x="18" y="70" class="sans" font-size="12.5" font-weight="600" fill="#CBD5E1">Senior Software Engineer (GovTech)</text>
-      <line x1="18" y1="84" x2="338" y2="84" stroke="#1E293B" stroke-width="1" />
-      <text x="18" y="105" class="sans" font-size="12" fill="#94A3B8">• Architected ALMS for Govt. of Telangana</text>
-      <text x="18" y="125" class="sans" font-size="12" fill="#94A3B8">• 60+ field audit workflow, RBAC &amp; Aadhaar/PAN</text>
-      <text x="18" y="145" class="sans" font-size="12" fill="#94A3B8">• CI/CD, test suites, AWS + Docker + Nginx</text>
-      <text x="18" y="164" class="mono" font-size="10.5" fill="#38BDF8">★ Zero-Data-Loss Migration · 1,000+ Apps</text>
+    <!-- Chapter 2: Intern to Backend Lead -->
+    <g transform="translate(318, 104)">
+      <rect x="0" y="0" width="272" height="186" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#10B981" />
+      <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#34D399">DEC 2022 – 2024 · NAVGURUKUL</text>
+      <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">02. The Climb</text>
+      <text x="16" y="68" class="sans" font-size="11.5" font-weight="600" fill="#CBD5E1">Intern → SWE → Backend Lead</text>
+      <line x1="16" y1="81" x2="256" y2="81" stroke="#1E293B" stroke-width="1" />
+      <text x="16" y="101" class="sans" font-size="11.5" fill="#94A3B8">• Started on Hapi.js &amp; Postgres</text>
+      <text x="16" y="121" class="sans" font-size="11.5" fill="#94A3B8">• Shipped 3 Google APIs to prod</text>
+      <text x="16" y="141" class="sans" font-size="11.5" fill="#94A3B8">• Led code reviews &amp; RCA ops</text>
+      <text x="16" y="170" class="mono" font-size="10" fill="#34D399">★ Best Employee Award '24</text>
     </g>
 
-    <!-- Card 3: Sparquer AccessHub -->
-    <g transform="translate(816, 104)">
-      <rect x="0" y="0" width="356" height="176" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
-      <rect x="0" y="0" width="356" height="3.5" rx="1.75" fill="#818CF8" />
-      <text x="18" y="25" class="mono" font-size="10.5" font-weight="700" fill="#A5B4FC">FEB 2026 – PRESENT · HYDERABAD</text>
-      <text x="18" y="50" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Sparquer · AccessHub</text>
-      <text x="18" y="70" class="sans" font-size="12.5" font-weight="600" fill="#CBD5E1">Software Engineer (Promoted 3 Mo In)</text>
-      <line x1="18" y1="84" x2="338" y2="84" stroke="#1E293B" stroke-width="1" />
-      <text x="18" y="105" class="sans" font-size="12" fill="#94A3B8">• Core architecture: CV, NestJS, Next.js &amp; Docker</text>
-      <text x="18" y="125" class="sans" font-size="12" fill="#94A3B8">• Standardized API contracts &amp; event payloads</text>
-      <text x="18" y="145" class="sans" font-size="12" fill="#94A3B8">• Tuned backpressure, throughput &amp; code reviews</text>
-      <text x="18" y="164" class="mono" font-size="10.5" fill="#A5B4FC">★ Real-Time RTSP · YOLO · ArcFace · Qdrant</text>
+    <!-- Chapter 3: Multi-Tenant Scale (Zuvy) -->
+    <g transform="translate(608, 104)">
+      <rect x="0" y="0" width="272" height="186" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#38BDF8" />
+      <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#38BDF8">2024 – NOV 2025 · ZUVY LMS</text>
+      <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">03. Scale &amp; Systems</text>
+      <text x="16" y="68" class="sans" font-size="11.5" font-weight="600" fill="#CBD5E1">Senior Software Engineer</text>
+      <line x1="16" y1="81" x2="256" y2="81" stroke="#1E293B" stroke-width="1" />
+      <text x="16" y="101" class="sans" font-size="11.5" fill="#94A3B8">• Multi-tenant cohort schemas</text>
+      <text x="16" y="121" class="sans" font-size="11.5" fill="#94A3B8">• Redis-cached progress views</text>
+      <text x="16" y="141" class="sans" font-size="11.5" fill="#94A3B8">• Judge0 automated code eval</text>
+      <text x="16" y="170" class="mono" font-size="10" fill="#38BDF8">★ High-Scale EdTech SaaS</text>
     </g>
 
-    <!-- Bottom Recognition & Education Bar -->
-    <g transform="translate(28, 296)">
+    <!-- Chapter 4: Sparquer GovTech & AI -->
+    <g transform="translate(898, 104)">
+      <rect x="0" y="0" width="274" height="186" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4" />
+      <rect x="0" y="0" width="274" height="3.5" rx="1.75" fill="#818CF8" />
+      <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#A5B4FC">NOV 2025 – PRESENT · HYD</text>
+      <text x="16" y="49" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">04. Sparquer · Impact</text>
+      <text x="16" y="68" class="sans" font-size="11.5" font-weight="600" fill="#CBD5E1">Promoted 3 Months In</text>
+      <line x1="16" y1="81" x2="258" y2="81" stroke="#1E293B" stroke-width="1" />
+      <text x="16" y="101" class="sans" font-size="11.5" fill="#94A3B8">• Architected digital GovTech ops</text>
+      <text x="16" y="121" class="sans" font-size="11.5" fill="#94A3B8">• AI vision + TS orchestration</text>
+      <text x="16" y="141" class="sans" font-size="11.5" fill="#94A3B8">• Cloud AWS &amp; on-prem Docker</text>
+      <text x="16" y="170" class="mono" font-size="10" fill="#A5B4FC">★ Mission-Critical Delivery</text>
+    </g>
+
+    <!-- Bottom Strip -->
+    <g transform="translate(28, 306)">
       <rect x="0" y="0" width="1144" height="40" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
       <text x="572" y="24" text-anchor="middle" class="mono" font-size="11.5" fill="#E2E8F0">
-        <tspan fill="#FBBF24">AWARDS:</tspan> Best Employee Award (NavGurukul, 2024)  <tspan fill="#334155">|</tspan>  1st Prize, Tech Startup Pitch — "Law Bagisha" (May 2022)  <tspan fill="#334155">|</tspan>  <tspan fill="#38BDF8">EDU:</tspan> IT Diploma in Software Dev  <tspan fill="#334155">|</tspan>  <tspan fill="#34D399">LANG:</tspan> EN · TE · HI · OR
+        <tspan fill="#FBBF24">ORIGIN:</tspan> Odisha → Dharamshala → Hyderabad  <tspan fill="#334155">|</tspan>  <tspan fill="#38BDF8">EDU:</tspan> IT Diploma in Software Dev (NavGurukul)  <tspan fill="#334155">|</tspan>  <tspan fill="#34D399">SPOKEN:</tspan> English · Telugu · Hindi · Odia
       </text>
     </g>
   </g>
 
-  <rect x="2" y="2" width="1196" height="351" rx="18" fill="none" stroke="url(#tlBorder)" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="361" rx="18" fill="none" stroke="url(#tlBorder)" stroke-width="1.5" />
 </svg>

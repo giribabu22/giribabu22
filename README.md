@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero-command-center.svg" width="100%" alt="Pillala Giribabu — Full-Stack Software Engineer & Distributed Systems Command Center" />
+  <img src="./assets/hero-command-center.svg" width="100%" alt="Pillala Giribabu — Full-Stack Software Engineer & Distributed Systems" />
 </div>
 
 <div align="center">
   <br />
   <a href="https://github.com/giribabu22">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=920&lines=Full-Stack+Software+Engineer+%7C+TypeScript%2C+Python+%26+Distributed+Systems;Event-Driven+Backends+%2B+Real-Time+RTSP%2FYOLO%2FArcFace+Vision+Pipelines;Mission-Critical+GovTech+(ALMS)+%26+Multi-Tenant+SaaS+(Zuvy+%26+AccessHub);Zero-Data-Loss+Migrations+%C2%B7+Backpressure+Tuning+%C2%B7+On-Prem+Docker+%26+AWS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=960&lines=Odisha+%E2%86%92+Dharamshala+%E2%86%92+Hyderabad+%C2%B7+4%2B+Yrs+Engineering;Full-Stack+Engineer+%C2%B7+TypeScript%2C+Python+%26+Systems;Intern+%E2%86%92+Backend+Lead+('24+Award)+%E2%86%92+Promoted+3+Mo+In;Event-Driven+Backends+%C2%B7+GovTech+%C2%B7+Real-Time+AI+Workloads" alt="Typing SVG" />
   </a>
   <br />
 
@@ -26,73 +26,77 @@
 
 ---
 
-## ⚡ Engineering DNA
+## 🧭 My Journey: From the Himalayas to Production Systems
 
-Full-stack software engineer with **4 years of production experience** architecting web platforms, event-driven backends, and real-time computer vision pipelines across **TypeScript, Python, JavaScript, SQL, Bash, Next.js, NestJS, Node.js, React, and PostgreSQL**.
+My path into software engineering didn't start in a corporate office—it started with curiosity, grit, and a **residential Computer Science fellowship in the mountains of Dharamshala (`NavGurukul`)**, thousands of kilometers from home in Odisha.
 
-- 🧠 **Dual-Runtime System Design:** Pairs **TypeScript** (`NestJS` APIs & `Next.js` web clients) for strongly typed service orchestration and UI responsiveness with **Python** computer vision inference modules—bridged via **RabbitMQ**, **Redis**, **PostgreSQL/Prisma**, and **Qdrant**.
-- 🏛️ **Mission-Critical Reliability:** Delivered government-grade approval platforms for the **Government of Telangana**, multi-tenant EdTech systems with automated **Judge0** scoring, and on-premise real-time attendance/visitor/security pipelines.
-- 🔧 **Production First:** Obsessed with bounded queues, backpressure control, standardized API/event contracts, zero-data-loss schema restructuring, query/index tuning, and root-cause debugging.
+- 🌱 **The Spark (`2021 – 2022`):** Learned engineering the hands-on way—writing Python automation scripts, web scrapers, and voice assistants late into the night, and pitching **"Law Bagisha"** (an initiative to teach law and legal rights to children in simple language) to win **1st Prize at a Tech Startup Pitch Event (May 2022)**.
+- 🧗 **Earning Every Step (`Dec 2022 – Nov 2025`):** Started as an **Intern** writing `Hapi.js` and `PostgreSQL` REST APIs. Earned my promotion after independently shipping **3 production Google integrations (Calendar, Meet, YouTube)**, stayed calm resolving live incidents through root-cause analysis, and climbed to **Backend Lead & Senior Software Engineer**—recognized with the **Best Employee Award (2024)**. Along the way, I helped scale **Zuvy**, a multi-tenant LMS serving large student cohorts with automated code scoring.
+- ⚡ **High-Trust Systems (`Nov 2025 – Present · Sparquer, Hyderabad`):** Stepped into architecting high-accountability public-sector workflow platforms and AI-driven security systems. Within **3 months of joining**, I was promoted to help drive cross-functional architecture across typed TypeScript backends, Python inference workloads, web clients, and resilient cloud/on-premise delivery.
+- 🗣️ **Beyond the Terminal:** Polyglot in human languages too—fluent in **English, Telugu, Hindi, and Odia**—and constantly writing, tinkering, and distilling timeless software lessons in my open-source engineering handbook.
 
 ---
 
-## 🏗️ Live Architecture Spotlight — AccessHub
+## 🏗️ Architecture Playbook (High-Level Reference)
+
+> 🔒 *Note: To respect employer and client confidentiality, this blueprint shows the **generalized architectural patterns** I apply when designing event-driven and real-time AI systems—proprietary product wiring, client workflows, and internal topologies are intentionally abstracted.*
 
 <div align="center">
-  <img src="./assets/accesshub-architecture.svg" width="100%" alt="AccessHub Real-Time AI Vision & Multi-Tenant Distributed Architecture" />
+  <img src="./assets/system-blueprint.svg" width="100%" alt="High-Level Distributed Systems and Real-Time AI Reference Blueprint" />
 </div>
 
 <br />
 
-## 🚀 Flagship Production Systems
+<details>
+<summary>🔍 <b>Core Engineering Principles Behind My Systems (Click to Expand)</b></summary>
+<br />
+
+- **Bounded Queues & Backpressure:** Real-time streams can quickly overwhelm downstream compute. I rely on controlled sampling rates, bounded queues, worker concurrency limits, and graceful reconnection so latency stays predictable without exhausting CPU/RAM.
+- **Decoupled Compute Stages:** Separating lightweight detection from heavier downstream inference avoids redundant model execution and keeps compute scaling clean and modular.
+- **Dual-Runtime Discipline:** Pairing strongly typed **TypeScript** (`NestJS` + `Next.js`) for API contracts, tenant boundaries, and UI responsiveness with **Python** for compute-heavy workloads, bridged via async message brokers and fast caching.
+- **Zero-Data-Loss Evolution:** Treating relational schema changes, audit trails, composite indexing, and incremental migrations with strict verification so live records stay intact under change.
+
+</details>
+
+---
+
+## 🚀 Selected Production Impact (High-Level)
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>👁️ AccessHub</h3>
-      <sub><b>AI Attendance, Visitor &amp; Security Platform</b> · <i>Sparquer</i></sub>
+      <sub><b>AI Attendance &amp; Security Platform</b> · <i>Sparquer</i></sub>
       <br /><br />
-      Engineered multi-service architecture across Python CV inference, NestJS orchestration, Next.js UI, and on-premise Docker nodes.
+      Driving cross-functional architecture and core services across computer vision workloads, typed TypeScript APIs, responsive web consoles, and containerized on-premise delivery.
       <br /><br />
-      <code>TypeScript</code> <code>Python</code> <code>NestJS</code> <code>Next.js</code> <code>RabbitMQ</code> <code>Redis</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Qdrant</code> <code>YOLO</code> <code>ArcFace</code> <code>GStreamer</code> <code>RTSP</code> <code>Docker</code>
+      <code>TypeScript</code> <code>Python</code> <code>NestJS</code> <code>Next.js</code> <code>Async Queues</code> <code>Vector Search</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
     <td width="33%" valign="top">
       <h3>🛡️ ALMS</h3>
-      <sub><b>Arms License Management System</b> · <i>Govt. of Telangana</i></sub>
+      <sub><b>Digital Licensing &amp; Workflow Platform</b> · <i>GovTech</i></sub>
       <br /><br />
-      Replaced manual routing with a <b>60+ field</b> auditable approval workflow, multi-level RBAC, Aadhaar/PAN checks, and zero-data-loss DB restructuring.
+      Replaced manual physical routing with an auditable multi-stage approval platform featuring fine-grained RBAC, structured validation, CI/CD automation, and cloud deployment.
       <br /><br />
-      <code>Node.js</code> <code>NestJS</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>Prisma</code> <code>AWS EC2/S3</code> <code>CloudFront</code> <code>IAM</code> <code>Docker</code> <code>Nginx</code>
+      <code>Node.js</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>AWS</code> <code>Docker</code> <code>CI/CD</code>
     </td>
     <td width="33%" valign="top">
       <h3>🎓 Zuvy LMS</h3>
       <sub><b>Multi-Tenant Learning Platform</b> · <i>NavGurukul</i></sub>
       <br /><br />
-      Architected bootcamp-to-module-to-chapter multi-tenant PostgreSQL schemas, Redis-cached progress views, and Judge0 code execution.
+      Architected multi-tenant curriculum schemas, cached progress tracking, automated multi-language code assessment, and 3 production Google Workspace integrations.
       <br /><br />
       <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code> <code>AWS</code> <code>Judge0</code> <code>REST APIs</code> <code>Google APIs</code>
     </td>
   </tr>
 </table>
 
-<details>
-<summary>🔍 <b>Deep-Dive Architectural Decisions &amp; Engineering Outcomes (Click to Expand)</b></summary>
-<br />
-
-- **AccessHub — Video &amp; Resource Optimization:** Engineered `RTSP`/`GStreamer` frame-processing pipelines with controlled frame sampling, bounded queues, worker concurrency limits, and automated camera reconnection to cut processing delays, eliminate stale-frame buildup, and keep CPU/RAM predictable.
-- **AccessHub — Decoupled Inference &amp; Multi-Tenancy:** Separated `YOLO` object detection from `ArcFace` face recognition to eliminate redundant model runs, paired embeddings with `Qdrant` similarity search, and enforced strict organization-level isolation across camera streams, employee records, face embeddings, and attendance events.
-- **AccessHub — On-Premise Scale:** Packaged modular `Docker` services for on-premise server nodes while applying `Prisma` query tuning, database indexing, pagination, and responsive `Next.js` updates.
-- **ALMS — Workflow &amp; Data Integrity:** Restructured license, application, and file relationships in `PostgreSQL` with zero data loss across existing records, built full audit trails with `RBAC` and Aadhaar/PAN validation, set up `CI/CD` + automated test suites, and deployed on `AWS` (`EC2`, `S3`, `CloudFront`, `IAM`) via `Docker` &amp; `Nginx`.
-- **Zuvy &amp; SaaS Integrations:** Built multi-language automated `Judge0` code assessment for large student cohorts and independently shipped 3 production Google API integrations (**Google Calendar, Google Meet, YouTube**).
-
-</details>
-
 ---
 
-## ⏳ Execution Timeline & Recognition
+## ⏳ The Journey Timeline
 
 <div align="center">
-  <img src="./assets/career-evolution.svg" width="100%" alt="Pillala Giribabu 4-Year Career Timeline & Awards" />
+  <img src="./assets/career-evolution.svg" width="100%" alt="Pillala Giribabu 4-Chapter Journey Timeline & Awards" />
 </div>
 
 <br />
